@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <ReloadedDir Condition="'$(ReloadedDir)' == ''">C:\Reloaded-II</ReloadedDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Reloaded.Mod.Interfaces" HintPath="$(ReloadedDir)\Loader\X64\Reloaded.Mod.Interfaces.dll" Private="false" />
+    <Reference Include="CriFs.V2.Hook.Interfaces" HintPath="$(ReloadedDir)\Mods\crifs.v2.hook\x64\CriFs.V2.Hook.Interfaces.dll" Private="false" />
+    <Reference Include="AtlusScriptLibrary" HintPath="$(ReloadedDir)\Mods\reloaded.universal.fileemulationframework.bmd\AtlusScriptLibrary.dll" Private="false" />
+    <Compile Include="$(MSBuildThisFileDirectory)Mod.cs;$(MSBuildThisFileDirectory)Dialogue.cs;$(MSBuildThisFileDirectory)LocalPatch.cs" />
+  </ItemGroup>
+</Project>
